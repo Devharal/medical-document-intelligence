@@ -1,0 +1,9 @@
+langchain
+langchain-community
+pydantic
+faiss-cpu
+pypdf
+streamlit
+requests
+python-dotenv
+tiktoken
